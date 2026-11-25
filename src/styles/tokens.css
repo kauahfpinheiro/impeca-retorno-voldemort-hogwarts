@@ -1,0 +1,57 @@
+:root {
+  /* Core Palette: Midnight Navy, Obsidian, Aged Gold, Burgundy, Parchment */
+  --bg-void: #060913;
+  --bg-navy: #0c1324;
+  --bg-navy-elevated: #131d36;
+  --bg-card: rgba(16, 24, 44, 0.88);
+  --bg-card-solid: #111a30;
+
+  --gold-bright: #f5db8c;
+  --gold-main: #d4af37;
+  --gold-muted: #9a7b2c;
+  --gold-dim: rgba(212, 175, 55, 0.25);
+
+  --burgundy-main: #7f1d2d;
+  --burgundy-bright: #a8273b;
+  --burgundy-dark: #4f101a;
+
+  --parchment-light: #f6ebd4;
+  --parchment-mid: #ead7b1;
+  --parchment-dark: #d7bc8a;
+  --ink-dark: #23160c;
+  --ink-muted: #533b24;
+
+  --emerald-dark: #072017;
+  --emerald-main: #18a567;
+  --emerald-glow: #34d399;
+
+  --text-primary: #f3eee2;
+  --text-secondary: #c8c2b4;
+  --text-muted: #9299ad;
+
+  --success-bg: rgba(20, 83, 45, 0.45);
+  --success-border: #4ade80;
+  --success-text: #bbf7d0;
+
+  --danger-bg: rgba(127, 29, 29, 0.45);
+  --danger-border: #f87171;
+  --danger-text: #fecaca;
+
+  --hint-bg: rgba(180, 125, 22, 0.22);
+  --hint-border: #eab308;
+  --hint-text: #fef08a;
+
+  /* Typography */
+  --font-display: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --font-narrative: 'Crimson Pro', Georgia, serif;
+  --font-ui: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  /* Shadows & Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-magic: 0 14px 40px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(212, 175, 55, 0.18);
+  --shadow-gold: 0 0 24px rgba(212, 175, 55, 0.22);
+  --shadow-parchment: 0 12px 30px rgba(0, 0, 0, 0.45), inset 0 0 40px rgba(139, 98, 43, 0.18);
+}

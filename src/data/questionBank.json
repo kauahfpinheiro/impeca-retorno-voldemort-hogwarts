@@ -1,0 +1,1225 @@
+[
+  {
+    "id": "ch1-q1",
+    "subject": "Matemática",
+    "category": "Progressão Geométrica",
+    "subcategory": "Identificação de PG",
+    "difficulty": "facil",
+    "missionIds": ["ch1"],
+    "templateId": "manual_pg_identificar_1",
+    "source": "manual",
+    "type": "choice",
+    "title": "O Código das Corujas",
+    "skillTag": "Identificar PG",
+    "narrative": "Na Torre das Corujas, quatro relatórios de pulsos mágicos foram interceptados. Apenas um deles apresenta o padrão característico de Voldemort: uma Progressão Geométrica, onde cada termo é obtido multiplicando o anterior por uma constante.",
+    "question": "Qual das sequências de energia abaixo representa uma Progressão Geométrica (PG)?",
+    "options": [
+      { "id": "a", "label": "3, 6, 9, 12, 15, ..." },
+      { "id": "b", "label": "2, 6, 18, 54, 162, ..." },
+      { "id": "c", "label": "1, 4, 9, 16, 25, ..." },
+      { "id": "d", "label": "5, 10, 15, 25, 40, ..." }
+    ],
+    "correctAnswer": "b",
+    "displayAnswer": "2, 6, 18, 54, 162, ...",
+    "hints": [
+      "Observe como passamos de um número para o próximo em cada sequência: somando sempre o mesmo valor ou multiplicando sempre pelo mesmo valor?",
+      "Em uma Progressão Geométrica (PG), a divisão entre qualquer termo e o termo anterior dá sempre o mesmo resultado (a razão q).",
+      "Teste dividir o 2º termo pelo 1º e o 3º pelo 2º na alternativa B: 6 ÷ 2 = 3, 18 ÷ 6 = 3, 54 ÷ 18 = 3."
+    ],
+    "wrongFeedback": "Cuidado! Em uma PG não somamos um valor fixo — nós multiplicamos sempre pela mesma constante (razão q). Verifique as razões entre termos vizinhos.",
+    "resolution": [
+      "Na sequência 2, 6, 18, 54, 162...",
+      "6 ÷ 2 = 3  |  18 ÷ 6 = 3  |  54 ÷ 18 = 3  |  162 ÷ 54 = 3",
+      "Como existe uma multiplicação constante por q = 3, trata-se de uma Progressão Geométrica."
+    ],
+    "explanation": "A sequência (3, 6, 9, 12...) soma +3 (é uma PA). Os quadrados (1, 4, 9, 16...) não têm razão fixa. Já em 2, 6, 18, 54, 162..., cada termo é o triplo do anterior (q = 3).",
+    "clueUnlocked": "Pista da Biblioteca: A assinatura mágica de Voldemort sempre se multiplica por uma razão constante.",
+    "tags": ["pg", "sequencias", "identificacao", "biblioteca"]
+  },
+  {
+    "id": "ch1-q2",
+    "subject": "Matemática",
+    "category": "Progressão Geométrica",
+    "subcategory": "Cálculo da razão",
+    "difficulty": "facil",
+    "missionIds": ["ch1"],
+    "templateId": "manual_pg_razao_1",
+    "source": "manual",
+    "type": "number",
+    "title": "A Razão das Sombras",
+    "skillTag": "Descobrir a razão q",
+    "narrative": "Ao abrir um livro acorrentado na Seção Restrita, surge o registro horário de um fragmento sombrio: 4, 12, 36, 108, ...",
+    "question": "Sabendo que essa sequência forma uma PG, qual é o valor da razão q desse crescimento?",
+    "visual": {
+      "type": "sequence",
+      "terms": [4, 12, 36, 108],
+      "unknownIndex": null,
+      "ratioLabel": "× q"
+    },
+    "correctAnswer": 3,
+    "displayAnswer": "3",
+    "unit": "",
+    "placeholder": "Digite o valor de q (ex: 2)",
+    "hints": [
+      "Pergunte-se: por qual número precisamos multiplicar 4 para obter 12?",
+      "Para descobrir a razão q de uma PG, basta dividir um termo pelo seu antecessor: q = a₂ ÷ a₁.",
+      "Calcule q = 12 ÷ 4. Confirme se 12 × q = 36 e 36 × q = 108."
+    ],
+    "wrongFeedback": "Lembre-se: a razão q é o fator de multiplicação entre termos consecutivos, encontrado fazendo q = a₂ ÷ a₁ (e não a₂ − a₁).",
+    "resolution": [
+      "Dados da PG: a₁ = 4, a₂ = 12, a₃ = 36, a₄ = 108",
+      "Aplicando q = a₂ ÷ a₁ → q = 12 ÷ 4 = 3",
+      "Conferência: 4 × 3 = 12; 12 × 3 = 36; 36 × 3 = 108."
+    ],
+    "explanation": "A razão q = 3 significa que, a cada hora, a energia desse fragmento triplica.",
+    "clueUnlocked": "Pista da Biblioteca: Dividindo qualquer leitura pela anterior, revelamos o ritmo exato do ritual.",
+    "tags": ["pg", "razao", "biblioteca"]
+  },
+  {
+    "id": "ch1-q3",
+    "subject": "Matemática",
+    "category": "Progressão Geométrica",
+    "subcategory": "Próximo termo",
+    "difficulty": "facil",
+    "missionIds": ["ch1"],
+    "templateId": "manual_pg_proximo_1",
+    "source": "manual",
+    "type": "number",
+    "title": "O Próximo Pulso",
+    "skillTag": "Determinar próximo termo",
+    "narrative": "Um fragmento detectado nos corredores da biblioteca começou com 5 unidades de energia e dobra a cada ciclo de lua, formando a PG: 5, 10, 20, 40, ...",
+    "question": "Mantendo esse padrão, qual será a energia do fragmento no 5º termo (a₅) dessa sequência?",
+    "visual": {
+      "type": "sequence",
+      "terms": [5, 10, 20, 40, "?"],
+      "unknownIndex": 4,
+      "ratioLabel": "× 2"
+    },
+    "correctAnswer": 80,
+    "displayAnswer": "80",
+    "unit": "unidades",
+    "placeholder": "Digite o valor de a₅",
+    "hints": [
+      "Observe o que acontece de um termo para o seguinte: 5 → 10 → 20 → 40.",
+      "A razão é q = 2 (cada termo é o dobro do anterior). O 4º termo já é 40.",
+      "Multiplique o 4º termo pela razão: a₅ = 40 × 2."
+    ],
+    "wrongFeedback": "Ainda não! Note que não estamos somando +10 ou +20 — o valor está dobrando a cada passo.",
+    "resolution": [
+      "Temos a₁ = 5 e razão q = 2.",
+      "Como a₄ = 40, o próximo termo é a₅ = a₄ · q = 40 × 2 = 80.",
+      "Pelo termo geral: a₅ = 5 · 2^(5−1) = 5 · 2⁴ = 5 · 16 = 80."
+    ],
+    "explanation": "Quando a energia dobra sucessivamente, cada novo ciclo dá um salto maior que o anterior: 5, 10, 20, 40, 80.",
+    "clueUnlocked": "Pista da Biblioteca: Os pulsos dobram com precisão — precisamos prever termos ainda mais distantes!",
+    "tags": ["pg", "proximo-termo", "biblioteca"]
+  },
+  {
+    "id": "ch1-q4",
+    "subject": "Matemática",
+    "category": "Progressão Geométrica",
+    "subcategory": "Termo geral",
+    "difficulty": "medio",
+    "missionIds": ["ch1"],
+    "templateId": "manual_pg_termo_geral_1",
+    "source": "manual",
+    "type": "number",
+    "title": "O Fragmento que Dobra",
+    "skillTag": "Termo geral da PG",
+    "narrative": "Você encontra um pergaminho queimado descrevendo o principal fragmento da magia de Voldemort: no 1º período ele possui a₁ = 2 unidades de energia, e a cada período sua energia dobra (2, 4, 8, 16, 32, ...).",
+    "question": "Aplicando a fórmula do termo geral aₙ = a₁ · q^(n−1), qual será a energia no 6º período (o 6º termo, a₆)?",
+    "visual": {
+      "type": "sequence",
+      "terms": [2, 4, 8, 16, 32, "?"],
+      "unknownIndex": 5,
+      "ratioLabel": "× 2"
+    },
+    "correctAnswer": 64,
+    "displayAnswer": "64",
+    "unit": "unidades",
+    "placeholder": "Digite o valor de a₆",
+    "hints": [
+      "Observe o que acontece de um termo para o próximo: 2, 4, 8, 16, 32...",
+      "Existe uma multiplicação constante por q = 2 entre os termos, começando em a₁ = 2.",
+      "Utilize a fórmula do termo geral da PG: a₆ = a₁ · q^(6−1) = 2 · 2⁵ = 2 · 32."
+    ],
+    "wrongFeedback": "Quase lá! Atenção ao expoente na fórmula aₙ = a₁ · q^(n−1): para n = 6, o expoente é 6 − 1 = 5 (e não 6).",
+    "resolution": [
+      "Identificamos: a₁ = 2, q = 2 e n = 6.",
+      "Fórmula do termo geral: aₙ = a₁ · q^(n−1)",
+      "a₆ = 2 · 2^(6−1) = 2 · 2⁵ = 2 · 32 = 64."
+    ],
+    "explanation": "O expoente é (n − 1) porque do 1º termo até o 6º termo ocorrem exatamente 5 multiplicações pela razão 2.",
+    "clueUnlocked": "Pista da Biblioteca: A fórmula aₙ = a₁ · q^(n−1) permite saltar direto para qualquer período futuro.",
+    "tags": ["pg", "termo-geral", "biblioteca"]
+  },
+  {
+    "id": "ch1-q5",
+    "subject": "Matemática",
+    "category": "Progressão Geométrica",
+    "subcategory": "Termo distante",
+    "difficulty": "medio",
+    "missionIds": ["ch1"],
+    "templateId": "manual_pg_termo_geral_2",
+    "source": "manual",
+    "type": "choice",
+    "title": "O Selo dos Oito Ciclos",
+    "skillTag": "Calcular termo distante",
+    "narrative": "Dumbledore alerta sobre uma segunda relíquia escondida nas masmorras. Ela inicia no 1º ciclo com a₁ = 3 unidades de energia e dobra (q = 2) a cada novo ciclo.",
+    "question": "Usando aₙ = a₁ · q^(n−1), qual será a energia dessa relíquia no 8º ciclo (a₈)?",
+    "options": [
+      { "id": "a", "label": "192 unidades" },
+      { "id": "b", "label": "256 unidades" },
+      { "id": "c", "label": "384 unidades" },
+      { "id": "d", "label": "768 unidades" }
+    ],
+    "correctAnswer": "c",
+    "displayAnswer": "384 unidades",
+    "hints": [
+      "Separe os dados do enunciado: a₁ = 3, q = 2 e queremos o termo de posição n = 8.",
+      "Substitua na fórmula: a₈ = 3 · 2^(8−1) = 3 · 2⁷. Lembre-se de resolver a potência ANTES da multiplicação!",
+      "Calcule 2⁷ = 128. Agora multiplique 3 × 128."
+    ],
+    "wrongFeedback": "Fique atento à ordem das operações e ao expoente! Primeiro calcule q^(n−1) = 2⁷ = 128, e só depois multiplique por a₁ = 3.",
+    "resolution": [
+      "Dados: a₁ = 3, q = 2, n = 8.",
+      "a₈ = 3 · 2^(8−1) = 3 · 2⁷",
+      "Como 2⁷ = 128, temos: a₈ = 3 · 128 = 384 unidades."
+    ],
+    "explanation": "Um erro muito comum é multiplicar 3 × 2 antes de elevar à potência — jamais faça isso! A potência atua apenas sobre a razão q.",
+    "clueUnlocked": "Pista da Biblioteca: Mesmo começando pequena (3 unidades), em 8 ciclos a energia já alcança 384 unidades!",
+    "tags": ["pg", "potenciacao", "termo-geral"]
+  },
+  {
+    "id": "ch1-q6",
+    "subject": "Matemática",
+    "category": "Progressão Geométrica",
+    "subcategory": "PG decrescente",
+    "difficulty": "dificil",
+    "missionIds": ["ch1"],
+    "templateId": "manual_pg_decrescente_1",
+    "source": "manual",
+    "type": "number",
+    "title": "O Contra-Feitiço de Contenção",
+    "skillTag": "PG decrescente (0 < q < 1)",
+    "narrative": "Para fechar a fenda aberta na Seção Restrita, os professores lançam um feitiço de contenção que reduz a energia pela metade (q = 0,5) a cada instante. No 1º instante, a fenda tinha a₁ = 320 unidades.",
+    "question": "Quantas unidades de energia restarão na fenda no 5º instante (a₅)?",
+    "visual": {
+      "type": "sequence",
+      "terms": [320, 160, 80, 40, "?"],
+      "unknownIndex": 4,
+      "ratioLabel": "× 0,5"
+    },
+    "correctAnswer": 20,
+    "displayAnswer": "20",
+    "unit": "unidades",
+    "placeholder": "Digite o valor de a₅",
+    "hints": [
+      "Uma PG também pode diminuir! Quando a razão está entre 0 e 1 (como q = 0,5 = 1/2), cada termo é metade do anterior.",
+      "Acompanhe a queda: a₁ = 320, a₂ = 160, a₃ = 80, a₄ = 40...",
+      "Use a fórmula: a₅ = 320 · (0,5)^(5−1) = 320 · (1/2)⁴ = 320 ÷ 16."
+    ],
+    "wrongFeedback": "Não desanime! Aqui a energia está sendo dividida por 2 a cada passo (multiplicada por 0,5). Metade de 40 é quanto?",
+    "resolution": [
+      "Dados: a₁ = 320, q = 1/2 = 0,5, n = 5.",
+      "a₅ = 320 · (1/2)^(5−1) = 320 · (1/2)⁴ = 320 · (1/16) = 20.",
+      "Sequência completa: 320 → 160 → 80 → 40 → 20."
+    ],
+    "explanation": "Quando 0 < q < 1 e a₁ > 0, temos uma PG decrescente — exatamente o mecanismo dos contra-feitiços de contenção!",
+    "clueUnlocked": "Pista da Biblioteca: O mapa aponta agora para o Observatório no Salão Principal!",
+    "tags": ["pg", "decrescente", "fracoes"]
+  },
+  {
+    "id": "ch1-q7",
+    "subject": "Matemática",
+    "category": "Progressão Geométrica",
+    "subcategory": "Soma dos termos iniciais",
+    "difficulty": "dificil",
+    "missionIds": ["ch1", "m_camara"],
+    "templateId": "manual_pg_soma_1",
+    "source": "manual",
+    "type": "choice",
+    "title": "Os Quatro Cristais da Câmara",
+    "skillTag": "Soma de termos em PG",
+    "narrative": "Na entrada secreta sob a Biblioteca, quatro cristais brilham em PG de razão q = 3, começando com 2 faíscas no primeiro cristal: 2, 6, 18, 54.",
+    "question": "Qual é o total acumulado de faíscas somando os 4 cristais juntos?",
+    "options": [
+      { "id": "a", "label": "72 faíscas" },
+      { "id": "b", "label": "80 faíscas" },
+      { "id": "c", "label": "108 faíscas" },
+      { "id": "d", "label": "162 faíscas" }
+    ],
+    "correctAnswer": "b",
+    "displayAnswer": "80 faíscas",
+    "hints": [
+      "Queremos a soma dos 4 primeiros termos: S₄ = 2 + 6 + 18 + 54.",
+      "Você pode somar diretamente agrupando pares fáceis: (2 + 18) + (6 + 54).",
+      "20 + 60 = 80 faíscas (ou pela fórmula da soma: 2 · (3⁴ − 1) / (3 − 1) = 80)."
+    ],
+    "wrongFeedback": "Atenção: não queremos o 5º termo (162), mas a SOMA dos 4 primeiros cristais (2 + 6 + 18 + 54).",
+    "resolution": [
+      "Termos dos 4 cristais: 2, 6, 18 e 54.",
+      "Somando: (2 + 18) + (6 + 54) = 20 + 60 = 80.",
+      "Pela fórmula Sₙ = a₁ · (qⁿ − 1)/(q − 1): S₄ = 2 · (81 − 1)/2 = 80."
+    ],
+    "explanation": "Em uma PG, o último termo cresce tão rápido que sozinho (54) já supera a soma de todos os anteriores (2 + 6 + 18 = 26)!",
+    "clueUnlocked": "Pista Arcana: O acúmulo total de uma PG é dominado pelos seus últimos ciclos.",
+    "tags": ["pg", "soma", "camara-secreta"]
+  },
+  {
+    "id": "ch2-q1",
+    "subject": "Matemática",
+    "category": "Funções Exponenciais",
+    "subcategory": "Coeficiente e base",
+    "difficulty": "facil",
+    "missionIds": ["ch2"],
+    "templateId": "manual_exp_anatomia_1",
+    "source": "manual",
+    "type": "choice",
+    "title": "Anatomia do Feitiço Exponencial",
+    "skillTag": "Base e valor inicial",
+    "narrative": "No telescópio arcano do Observatório, a energia sombria aparece descrita pela lei matemática f(x) = 5 · 3^x, onde x representa as horas transcorridas desde o início do ritual.",
+    "question": "Na função exponencial f(x) = a · b^x, o que significam exatamente os números 5 e 3 em f(x) = 5 · 3^x?",
+    "options": [
+      { "id": "a", "label": "5 é o fator que multiplica a cada hora, e 3 é a energia inicial." },
+      { "id": "b", "label": "5 é a energia inicial (quando x = 0), e 3 é a base, mostrando que a energia triplica a cada hora." },
+      { "id": "c", "label": "5 é o tempo máximo do ritual, e 3 é somado a cada hora." },
+      { "id": "d", "label": "Devemos multiplicar 5 por 3 primeiro, transformando a função em f(x) = 15^x." }
+    ],
+    "correctAnswer": "b",
+    "displayAnswer": "5 é a energia inicial (quando x = 0), e 3 é a base (triplica a cada hora).",
+    "hints": [
+      "Calcule quanto vale f(0), isto é, no instante inicial x = 0. Lembre-se de que todo número positivo elevado a 0 vale 1 (3⁰ = 1).",
+      "Como f(0) = 5 · 3⁰ = 5 · 1 = 5, o coeficiente 'a' (5) é sempre o valor inicial!",
+      "Agora compare f(0) = 5, f(1) = 15 e f(2) = 45: a base 'b' (3) é o fator que multiplica o resultado a cada +1 em x."
+    ],
+    "wrongFeedback": "Revise o papel de 'a' e 'b' em f(x) = a · b^x: teste substituir x = 0 e x = 1 para ver quem é o valor inicial e quem multiplica!",
+    "resolution": [
+      "Em f(x) = a · b^x, o coeficiente a = 5 é o valor inicial, pois f(0) = 5 · 3⁰ = 5.",
+      "A base b = 3 indica o fator de multiplicação a cada unidade de x: f(1) = 15, f(2) = 45, f(3) = 135...",
+      "Nunca multiplicamos a · b antes da potência, pois apenas o 3 está elevado a x."
+    ],
+    "explanation": "Entender o papel de a (valor inicial) e b (fator de crescimento) permite ler qualquer fenômeno exponencial em segundos!",
+    "clueUnlocked": "Pista do Observatório: Em f(x) = a · b^x, 'a' revela de onde a magia partiu e 'b' revela quão rápido ela se multiplica.",
+    "tags": ["exponencial", "conceito", "observatorio"]
+  },
+  {
+    "id": "ch2-q2",
+    "subject": "Matemática",
+    "category": "Funções Exponenciais",
+    "subcategory": "Tabela para função",
+    "difficulty": "facil",
+    "missionIds": ["ch2"],
+    "templateId": "manual_exp_tabela_1",
+    "source": "manual",
+    "type": "choice",
+    "title": "O Cálice das Tabelas",
+    "skillTag": "Relacionar tabela e função",
+    "narrative": "Os monitores do Salão Principal mediram a energia f(x) de um cálice enfeitiçado hora após hora e anotaram tudo na tabela abaixo.",
+    "question": "Qual função exponencial corresponde exatamente aos valores registrados na tabela?",
+    "visual": {
+      "type": "table",
+      "headers": ["Tempo x (horas)", "0", "1", "2", "3", "4"],
+      "rows": [["Energia f(x)", "10", "20", "40", "80", "160"]]
+    },
+    "options": [
+      { "id": "a", "label": "f(x) = 10 + 10x" },
+      { "id": "b", "label": "f(x) = 2 · 10^x" },
+      { "id": "c", "label": "f(x) = 10 · 2^x" },
+      { "id": "d", "label": "f(x) = 20 · 2^x" }
+    ],
+    "correctAnswer": "c",
+    "displayAnswer": "f(x) = 10 · 2^x",
+    "hints": [
+      "Olhe primeiro para a coluna x = 0: qual é o valor inicial f(0)? Esse será o coeficiente 'a'.",
+      "Agora veja por quanto f(x) está sendo multiplicado quando x aumenta 1 hora: 10 → 20 → 40 → 80 → 160.",
+      "Temos valor inicial a = 10 e base b = 2 (pois dobra a cada hora). Monte f(x) = a · b^x."
+    ],
+    "wrongFeedback": "Teste a opção escolhida com x = 0 e x = 2! A função correta precisa gerar f(0) = 10 e f(2) = 40.",
+    "resolution": [
+      "Para x = 0, a tabela dá f(0) = 10 → logo a = 10.",
+      "A cada hora, o valor dobra (20 ÷ 10 = 2, 40 ÷ 20 = 2) → logo b = 2.",
+      "Portanto, f(x) = 10 · 2^x. Conferindo em x = 4: 10 · 2⁴ = 10 · 16 = 160."
+    ],
+    "explanation": "Com apenas o valor em x = 0 e a razão entre duas colunas vizinhas, você já constrói a lei exponencial inteira!",
+    "clueUnlocked": "Pista do Observatório: A tabela do cálice revelou sua fórmula: f(x) = 10 · 2^x.",
+    "tags": ["exponencial", "tabela", "observatorio"]
+  },
+  {
+    "id": "ch2-q3",
+    "subject": "Matemática",
+    "category": "Funções Exponenciais",
+    "subcategory": "Cálculo de imagem",
+    "difficulty": "medio",
+    "missionIds": ["ch2"],
+    "templateId": "manual_exp_calculo_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Previsão à Meia-Noite",
+    "skillTag": "Calcular f(x)",
+    "narrative": "A névoa mágica ao redor do Salão Principal segue a função exponencial f(x) = 4 · 3^x, em que x é o número de horas após a meia-noite.",
+    "question": "Qual será a intensidade dessa névoa após x = 4 horas (isto é, o valor de f(4))?",
+    "correctAnswer": 324,
+    "displayAnswer": "324",
+    "unit": "unidades",
+    "placeholder": "Digite o valor de f(4)",
+    "hints": [
+      "Substitua x por 4 na expressão: f(4) = 4 · 3⁴.",
+      "Resolva primeiro a potência 3⁴ = 3 × 3 × 3 × 3.",
+      "3⁴ = 81. Agora multiplique 4 × 81 para encontrar f(4)."
+    ],
+    "wrongFeedback": "Verifique a conta da potência! 3⁴ não é 3 × 4 (12); é 3 multiplicado por si mesmo quatro vezes (3 × 3 × 3 × 3 = 81).",
+    "resolution": [
+      "Substituindo x = 4 em f(x) = 4 · 3^x:",
+      "f(4) = 4 · 3⁴ = 4 · (3 · 3 · 3 · 3) = 4 · 81",
+      "f(4) = 324 unidades de energia."
+    ],
+    "explanation": "Com base 3, em apenas 4 horas a energia saltou de 4 para 324 — um aumento de 81 vezes!",
+    "clueUnlocked": "Pista do Observatório: As funções de base 3 aceleram muito mais depressa que as de base 2.",
+    "tags": ["exponencial", "calculo", "potenciacao"]
+  },
+  {
+    "id": "ch2-q4",
+    "subject": "Matemática",
+    "category": "Funções Exponenciais",
+    "subcategory": "Relação PG e Exponencial",
+    "difficulty": "medio",
+    "missionIds": ["ch2"],
+    "templateId": "manual_exp_pg_bridge",
+    "source": "manual",
+    "type": "choice",
+    "title": "A Ponte Entre PG e Exponencial",
+    "skillTag": "Relação PG ↔ Exponencial",
+    "narrative": "Hermione coloca lado a lado as anotações da Biblioteca (a PG 6, 12, 24, 48..., com a₁ = 6 e q = 2) e o modelo do Observatório P(t) = 6 · 2^t (onde t = 0 corresponde ao 1º registro).",
+    "question": "Qual afirmação relaciona corretamente essa Progressão Geométrica e a Função Exponencial?",
+    "options": [
+      { "id": "a", "label": "A razão q da PG corresponde à base b da função exponencial, e a₁ corresponde ao valor inicial P(0)." },
+      { "id": "b", "label": "A razão q da PG corresponde ao expoente t, e a₁ corresponde à base b." },
+      { "id": "c", "label": "PG e função exponencial não têm ligação, pois uma usa multiplicação e a outra usa soma." },
+      { "id": "d", "label": "O valor de P(3) é igual ao 3º termo (a₃) da sequência." }
+    ],
+    "correctAnswer": "a",
+    "displayAnswer": "A razão q corresponde à base b, e a₁ corresponde ao valor inicial P(0).",
+    "hints": [
+      "Compare a fórmula da PG (aₙ = 6 · 2^(n−1)) com a função exponencial (P(t) = 6 · 2^t). Onde aparece o número 2 em ambas?",
+      "Na PG, 2 é a razão q. Na função, 2 é a base b. E quando t = 0 (que equivale a n = 1), P(0) = 6 = a₁.",
+      "Atenção à opção D: como t começa em 0, P(0)=a₁=6, P(1)=a₂=12, P(2)=a₃=24 e P(3)=a₄=48! Logo a opção correta é a A."
+    ],
+    "wrongFeedback": "Observe com calma as duas fórmulas: aₙ = a₁ · q^(n−1) e P(t) = a · b^t. Note qual elemento desempenha o mesmo papel multiplicativo.",
+    "resolution": [
+      "Na PG: aₙ = 6 · 2^(n−1), o valor inicial é a₁ = 6 e o fator multiplicativo é q = 2.",
+      "Na função exponencial: P(t) = 6 · 2^t, o valor inicial em t = 0 é P(0) = 6 e a base multiplicativa é b = 2.",
+      "Assim, uma PG positiva pode ser vista como uma função exponencial avaliada em instantes inteiros!"
+    ],
+    "explanation": "PG e Função Exponencial são duas faces da mesma magia: a PG observa passos discretos (1º, 2º, 3º...), enquanto a função exponencial descreve a evolução contínua no tempo.",
+    "clueUnlocked": "Pista do Observatório: Os dois modelos se unificaram! Agora podemos visualizar a curva no Orbe Gráfico.",
+    "tags": ["exponencial", "pg", "conceito"]
+  },
+  {
+    "id": "ch2-q5",
+    "subject": "Matemática",
+    "category": "Funções Exponenciais",
+    "subcategory": "Interpretação de gráfico",
+    "difficulty": "medio",
+    "missionIds": ["ch2"],
+    "templateId": "manual_exp_grafico_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Lendo o Orbe Gráfico I",
+    "skillTag": "Interpretação de gráfico",
+    "narrative": "O Orbe do Observatório projeta o gráfico da evolução da energia de Voldemort: E(x) = 5 · 2^x, onde x representa as horas. Clique nos pontos do gráfico interativo para inspecionar os valores exatos!",
+    "question": "Observando o gráfico interativo de E(x) = 5 · 2^x, de quanto a energia AUMENTOU entre a hora x = 3 e a hora x = 5 (isto é, E(5) − E(3))?",
+    "visual": {
+      "type": "chart",
+      "title": "Evolução do Poder de Voldemort: E(x) = 5 · 2^x",
+      "formulaLabel": "E(x) = 5 · 2^x",
+      "a": 5,
+      "b": 2,
+      "xMax": 6,
+      "highlightRange": [3, 5],
+      "showLinearComparison": true
+    },
+    "correctAnswer": 120,
+    "displayAnswer": "120",
+    "unit": "unidades",
+    "placeholder": "Digite o aumento E(5) − E(3)",
+    "hints": [
+      "Clique no ponto x = 3 e no ponto x = 5 no gráfico interativo acima para ler os valores de E(3) e E(5).",
+      "Você encontrará E(3) = 5 · 2³ = 40 e E(5) = 5 · 2⁵ = 160.",
+      "O aumento entre x = 3 e x = 5 é a diferença: E(5) − E(3) = 160 − 40."
+    ],
+    "wrongFeedback": "Atenção ao que foi pedido: não é o valor final E(5), mas o AUMENTO entre x = 3 e x = 5, ou seja, E(5) − E(3).",
+    "resolution": [
+      "Pelo gráfico e pela fórmula E(x) = 5 · 2^x:",
+      "Em x = 3: E(3) = 5 · 2³ = 5 · 8 = 40.",
+      "Em x = 5: E(5) = 5 · 2⁵ = 5 · 32 = 160.",
+      "Aumento no intervalo: 160 − 40 = 120 unidades."
+    ],
+    "explanation": "Em apenas 2 horas (de x = 3 a x = 5), Voldemort ganhou 120 unidades extras de energia — muito mais do que nas 3 primeiras horas somadas!",
+    "clueUnlocked": "Pista do Observatório: A curva revela o ponto exato em que o crescimento se torna explosivo.",
+    "tags": ["exponencial", "grafico", "variacao"]
+  },
+  {
+    "id": "ch2-q6",
+    "subject": "Matemática",
+    "category": "Funções Exponenciais",
+    "subcategory": "Aceleração exponencial",
+    "difficulty": "dificil",
+    "missionIds": ["ch2"],
+    "templateId": "manual_exp_grafico_2",
+    "source": "manual",
+    "type": "choice",
+    "title": "A Aceleração das Trevas",
+    "skillTag": "Análise de aceleração exponencial",
+    "narrative": "Compare dois intervalos de 2 horas no gráfico de E(x) = 5 · 2^x: de x = 0 até x = 2, a energia subiu de 5 para 20 (+15 unidades). Já de x = 4 até x = 6, ela saltou de 80 para 320 (+240 unidades)!",
+    "question": "O que esse comportamento comprova sobre o gráfico de uma função exponencial crescente (com a > 0 e b > 1)?",
+    "visual": {
+      "type": "chart",
+      "title": "Comparando Intervalos de 2 Horas em E(x) = 5 · 2^x",
+      "formulaLabel": "E(x) = 5 · 2^x",
+      "a": 5,
+      "b": 2,
+      "xMax": 6,
+      "showLinearComparison": true
+    },
+    "options": [
+      { "id": "a", "label": "O crescimento é sempre constante, formando uma linha reta inclinada." },
+      { "id": "b", "label": "O crescimento acelera progressivamente: quanto maior o valor atual, maior o aumento no mesmo intervalo, tornando a curva cada vez mais íngreme." },
+      { "id": "c", "label": "A função cresce rápido no começo e depois se estabiliza em um limite fixo." },
+      { "id": "d", "label": "O crescimento depende apenas do valor inicial a, sem influência da base b." }
+    ],
+    "correctAnswer": "b",
+    "displayAnswer": "O crescimento acelera progressivamente, tornando a curva cada vez mais íngreme.",
+    "hints": [
+      "Ative o botão 'Comparar com linear' no gráfico acima e observe a diferença de inclinação entre a reta e a curva.",
+      "Nos mesmos 2 intervalos de tempo, o ganho pulou de +15 para +240 — ou seja, o crescimento NÃO é constante.",
+      "Como cada multiplicação incide sobre um valor já maior, o aumento absoluto fica cada vez maior e a curva fica cada vez mais íngreme!"
+    ],
+    "wrongFeedback": "Olhe novamente para a forma da curva no Orbe: ela não é reta nem se estabiliza — ela sobe cada vez mais rápido!",
+    "resolution": [
+      "Intervalo [0, 2]: ΔE = 20 − 5 = 15 unidades em 2 horas.",
+      "Intervalo [4, 6]: ΔE = 320 − 80 = 240 unidades em 2 horas.",
+      "Em toda função exponencial crescente (a > 0, b > 1), o crescimento acelera progressivamente."
+    ],
+    "explanation": "É por isso que precisamos deter Voldemort agora: esperar 'só mais algumas horas' em um crescimento exponencial multiplica drasticamente o perigo!",
+    "clueUnlocked": "Pista do Observatório: O Orbe rastreou a fonte da curva até o Esconderijo das Trevas!",
+    "tags": ["exponencial", "grafico", "aceleracao"]
+  },
+  {
+    "id": "ch3-q1",
+    "subject": "Matemática",
+    "category": "Progressão Geométrica",
+    "subcategory": "PG em combate",
+    "difficulty": "medio",
+    "missionIds": ["ch3"],
+    "templateId": "manual_battle_pg_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Barreira da PG",
+    "spellName": "Finite Incantatem!",
+    "skillTag": "Identificação e cálculo de PG",
+    "damage": 200,
+    "narrative": "Voldemort ergue cinco barreiras sombrias em sequência. A resistência delas cresce em PG a cada segundo: 7, 21, 63, 189, ...",
+    "question": "Qual é a resistência da 5ª barreira (a₅) que você precisa igualar para quebrá-la?",
+    "visual": {
+      "type": "sequence",
+      "terms": [7, 21, 63, 189, "?"],
+      "unknownIndex": 4,
+      "ratioLabel": "× 3"
+    },
+    "correctAnswer": 567,
+    "displayAnswer": "567",
+    "unit": "pts",
+    "placeholder": "Digite a resistência a₅",
+    "hints": [
+      "Descubra primeiro a razão q dividindo o 2º termo pelo 1º: 21 ÷ 7.",
+      "A razão é q = 3 (pois 7×3 = 21, 21×3 = 63, 63×3 = 189).",
+      "Multiplique o 4º termo por 3: a₅ = 189 × 3."
+    ],
+    "wrongFeedback": "Voldemort bloqueou seu feitiço! Encontre a razão q = 21 ÷ 7 = 3 e multiplique 189 por 3.",
+    "resolution": [
+      "Razão da PG: q = 21 ÷ 7 = 3.",
+      "Como a₄ = 189, temos a₅ = 189 × 3 = 567.",
+      "Pela fórmula geral: a₅ = 7 · 3⁴ = 7 · 81 = 567."
+    ],
+    "explanation": "Barreira despedaçada! Você identificou a razão q = 3 e calculou o 5º termo com precisão.",
+    "tags": ["batalha", "pg", "combate"]
+  },
+  {
+    "id": "ch3-q2",
+    "subject": "Matemática",
+    "category": "Progressão Geométrica",
+    "subcategory": "Termo geral em combate",
+    "difficulty": "medio",
+    "missionIds": ["ch3"],
+    "templateId": "manual_battle_pg_2",
+    "source": "manual",
+    "type": "number",
+    "title": "O Vórtice de Sete Pulsos",
+    "spellName": "Expelliarmus!",
+    "skillTag": "Termo geral da PG",
+    "damage": 200,
+    "narrative": "Das mãos de Voldemort nasce um vórtice sombrio que inicia no 1º pulso com a₁ = 10 unidades e dobra (q = 2) a cada pulso.",
+    "question": "Use aₙ = a₁ · q^(n−1) para calcular a energia exata no 7º pulso (a₇) e desarmar o ataque!",
+    "correctAnswer": 640,
+    "displayAnswer": "640",
+    "unit": "unidades",
+    "placeholder": "Digite o valor de a₇",
+    "hints": [
+      "Separe os dados: a₁ = 10, q = 2 e n = 7.",
+      "Substitua na fórmula do termo geral: a₇ = 10 · 2^(7−1) = 10 · 2⁶.",
+      "Calcule 2⁶ = 64 e multiplique por 10."
+    ],
+    "wrongFeedback": "O vórtice contra-atacou! Lembre-se: o expoente é n − 1 = 7 − 1 = 6, e 2⁶ = 64.",
+    "resolution": [
+      "a₇ = a₁ · q^(7−1) = 10 · 2⁶",
+      "2⁶ = 64",
+      "a₇ = 10 · 64 = 640 unidades."
+    ],
+    "explanation": "Expelliarmus certeiro! A fórmula do termo geral desarmou o vórtice antes que ele atingisse força máxima.",
+    "tags": ["batalha", "pg", "termo-geral"]
+  },
+  {
+    "id": "ch3-q3",
+    "subject": "Matemática",
+    "category": "Funções Exponenciais",
+    "subcategory": "Avaliação em combate",
+    "difficulty": "medio",
+    "missionIds": ["ch3"],
+    "templateId": "manual_battle_exp_1",
+    "source": "manual",
+    "type": "choice",
+    "title": "O Cálice Ritualístico",
+    "spellName": "Stupefy!",
+    "skillTag": "Função exponencial",
+    "damage": 200,
+    "narrative": "No centro da arena, um cálice negro abastece Voldemort conforme a função exponencial V(t) = 25 · 2^t, onde t é o tempo em minutos.",
+    "question": "Qual é o valor de V(5), a energia despejada pelo cálice aos 5 minutos?",
+    "options": [
+      { "id": "a", "label": "250 unidades" },
+      { "id": "b", "label": "400 unidades" },
+      { "id": "c", "label": "800 unidades" },
+      { "id": "d", "label": "1600 unidades" }
+    ],
+    "correctAnswer": "c",
+    "displayAnswer": "800 unidades",
+    "hints": [
+      "Substitua t = 5 na fórmula: V(5) = 25 · 2⁵.",
+      "Calcule primeiro a potência 2⁵ = 2 × 2 × 2 × 2 × 2 = 32.",
+      "Agora multiplique 25 × 32."
+    ],
+    "wrongFeedback": "O cálice resistiu! Resolva primeiro 2⁵ = 32 e depois multiplique por 25 (dica: 25 × 4 = 100, e 32 = 4 × 8).",
+    "resolution": [
+      "V(5) = 25 · 2⁵",
+      "2⁵ = 32",
+      "V(5) = 25 · 32 = 800 unidades."
+    ],
+    "explanation": "Stupefy atingiu o cálice em cheio! Calcular a potência antes da multiplicação foi decisivo.",
+    "tags": ["batalha", "exponencial", "combate"]
+  },
+  {
+    "id": "ch3-q4",
+    "subject": "Matemática",
+    "category": "Funções Exponenciais",
+    "subcategory": "Comparação exponencial vs linear",
+    "difficulty": "dificil",
+    "missionIds": ["ch3"],
+    "templateId": "manual_battle_chart_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Exponencial vs. Linear",
+    "spellName": "Expecto Patronum!",
+    "skillTag": "Análise de crescimento",
+    "damage": 200,
+    "narrative": "Seu escudo linear cresce a um ritmo fixo: C(t) = 90t + 10. Mas Voldemort dispara sua magia exponencial V(t) = 10 · 3^t. Observe o gráfico de duelo abaixo!",
+    "question": "Em qual minuto inteiro t (t = 1, 2, 3 ou 4) a energia exponencial V(t) = 10 · 3^t ultrapassa pela primeira vez o escudo linear C(t) = 90t + 10?",
+    "visual": {
+      "type": "battle-chart",
+      "title": "Duelo de Curvas: V(t) = 10 · 3^t vs C(t) = 90t + 10",
+      "points": [
+        { "t": 0, "v": 10, "c": 10 },
+        { "t": 1, "v": 30, "c": 100 },
+        { "t": 2, "v": 90, "c": 190 },
+        { "t": 3, "v": 270, "c": 280 },
+        { "t": 4, "v": 810, "c": 370 }
+      ]
+    },
+    "correctAnswer": 4,
+    "displayAnswer": "4",
+    "unit": "minutos",
+    "placeholder": "Digite o minuto t (1 a 4)",
+    "hints": [
+      "Compare V(t) e C(t) em cada minuto clicando nos pontos do gráfico de duelo!",
+      "Em t = 3, temos V(3) = 10 · 27 = 270 e C(3) = 90(3) + 10 = 280. O escudo linear AINDA está na frente por 10 pontos!",
+      "Teste t = 4: V(4) = 10 · 3⁴ = 810 e C(4) = 90(4) + 10 = 370. A exponencial ultrapassa com folga!"
+    ],
+    "wrongFeedback": "Olhe bem para t = 3: V(3) = 270 ainda é menor que C(3) = 280! Verifique o minuto seguinte no gráfico.",
+    "resolution": [
+      "t = 1 → V(1) = 30 < C(1) = 100",
+      "t = 2 → V(2) = 90 < C(2) = 190",
+      "t = 3 → V(3) = 270 < C(3) = 280 (quase empate!)",
+      "t = 4 → V(4) = 810 > C(4) = 370 → ultrapassa em t = 4 minutos."
+    ],
+    "explanation": "Seu Patrono interceptou a virada! Mesmo começando atrás, todo crescimento exponencial (b > 1) sempre acaba superando qualquer crescimento linear.",
+    "tags": ["batalha", "exponencial", "grafico"]
+  },
+  {
+    "id": "ch3-q5",
+    "subject": "Matemática",
+    "category": "Funções Exponenciais",
+    "subcategory": "Decaimento exponencial",
+    "difficulty": "dificil",
+    "missionIds": ["ch3"],
+    "templateId": "manual_battle_decay_1",
+    "source": "manual",
+    "type": "number",
+    "title": "O Contra-Feitiço Decisivo",
+    "spellName": "Lumos Maxima!",
+    "skillTag": "Decaimento exponencial",
+    "damage": 200,
+    "narrative": "Voldemort cambaleia! Restam 640 unidades de energia em sua varinha. Cada onda de luz do seu Patrono reduz essa energia pela metade: f(x) = 640 · (0,5)^x.",
+    "question": "Após quantas ondas de luz (x) a energia da varinha de Voldemort cairá exatamente para 20 unidades?",
+    "correctAnswer": 5,
+    "displayAnswer": "5",
+    "unit": "ondas",
+    "placeholder": "Digite o valor de x",
+    "hints": [
+      "A cada onda x, a energia cai pela metade: x=0 → 640; x=1 → 320; x=2 → 160...",
+      "Monte a equação: 640 · (0,5)^x = 20 ⇒ (0,5)^x = 20 ÷ 640 = 1/32.",
+      "Quantas vezes precisamos multiplicar 1/2 para obter 1/32? Como 2⁵ = 32, temos (1/2)⁵ = 1/32!"
+    ],
+    "wrongFeedback": "Continue dividindo 640 por 2 e conte quantas divisões levam exatamente até 20: 640 → 320 → 160 → 80 → 40 → 20!",
+    "resolution": [
+      "Equação: 640 · (0,5)^x = 20",
+      "(0,5)^x = 20 / 640 = 1 / 32",
+      "Como 32 = 2⁵, temos (1/2)^x = (1/2)⁵ ⇒ x = 5 ondas."
+    ],
+    "explanation": "Lumos Maxima neutralizou o poder de Voldemort! Sua barra de energia despencou para zero — mas falta selar o portal temporal!",
+    "tags": ["batalha", "exponencial", "decaimento"]
+  },
+  {
+    "id": "ch3-q6",
+    "subject": "Matemática",
+    "category": "Logaritmos",
+    "subcategory": "Equação exponencial via logaritmo",
+    "difficulty": "dificil",
+    "missionIds": ["ch3"],
+    "templateId": "manual_battle_log_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Desafio Bônus — O Selo dos Logaritmos",
+    "spellName": "Colloportus Temporis!",
+    "skillTag": "Bônus: Logaritmos",
+    "isBonus": true,
+    "damage": 0,
+    "bonusPoints": 150,
+    "narrative": "Voldemort foi derrotado, mas um eco temporal tenta reabrir o portal! Esse eco cresce segundo P(t) = 3 · 2^t (com t em minutos) e reabriria o portal ao atingir P(t) = 192.",
+    "question": "Usando logaritmos para descobrir o tempo (b^t = y ⇔ t = log_b(y)), em quantos minutos t o eco atingiria 192 unidades?",
+    "correctAnswer": 6,
+    "displayAnswer": "6",
+    "unit": "minutos",
+    "placeholder": "Digite o tempo t (em minutos)",
+    "hints": [
+      "Primeiro monte a equação P(t) = 192 → 3 · 2^t = 192 e isole a potência dividindo os dois lados por 3.",
+      "Dividindo 192 por 3, obtemos 2^t = 64. Na linguagem dos logaritmos, isso significa t = log₂(64).",
+      "log₂(64) pergunta: 'a qual expoente devemos elevar 2 para dar 64?' Conte as potências de 2: 2¹=2, 2²=4, 2³=8, 2⁴=16, 2⁵=32, 2⁶=64!"
+    ],
+    "wrongFeedback": "Lembre-se do passo a passo: divida 192 por 3 (= 64) e descubra qual expoente t satisfaz 2^t = 64, ou seja, t = log₂(64).",
+    "resolution": [
+      "Queremos t tal que 3 · 2^t = 192.",
+      "Isolando a potência: 2^t = 192 ÷ 3 = 64.",
+      "Pela definição de logaritmo: t = log₂(64).",
+      "Como 2⁶ = 64, concluímos que t = 6 minutos."
+    ],
+    "explanation": "Sensacional! O logaritmo é a 'chave inversa' da exponencial: sempre que você precisa descobrir o TEMPO (o expoente), o logaritmo resolve o mistério!",
+    "tags": ["batalha", "logaritmos", "bonus"]
+  },
+  {
+    "id": "poc-q1",
+    "subject": "Matemática",
+    "category": "Frações",
+    "subcategory": "Fração de quantidade",
+    "difficulty": "facil",
+    "missionIds": ["m_pocoes"],
+    "templateId": "manual_frac_pocao_1",
+    "source": "manual",
+    "type": "number",
+    "title": "O Caldeirão do Professor Snape",
+    "skillTag": "Fração de medida",
+    "narrative": "Nas masmorras da Sala de Poções, o Professor Snape exige precisão absoluta: um frasco contém 240 ml de base aquosa, e exatamente 3/8 desse volume devem ser substituídos por essência de ditamno.",
+    "question": "Quantos mililitros (ml) de essência de ditamno você deve adicionar ao caldeirão?",
+    "correctAnswer": 90,
+    "displayAnswer": "90 ml",
+    "unit": "ml",
+    "placeholder": "Digite o volume em ml",
+    "hints": [
+      "Para calcular 3/8 de 240, primeiro descubra quanto vale 1/8 dividindo 240 por 8.",
+      "240 ÷ 8 = 30 ml (isso representa 1/8 do frasco).",
+      "Agora multiplique esse resultado por 3: 3 × 30 ml."
+    ],
+    "wrongFeedback": "Cuidado para não misturar na medida errada! Divida 240 pelo denominador (8) e multiplique pelo numerador (3).",
+    "resolution": [
+      "Queremos calcular (3/8) de 240 ml.",
+      "Dividindo pelo denominador: 240 ÷ 8 = 30 ml.",
+      "Multiplicando pelo numerador: 30 × 3 = 90 ml."
+    ],
+    "explanation": "Calcular a fração a/b de um total significa dividir em b partes iguais e tomar a dessas partes.",
+    "clueUnlocked": "Nota de Poções: Snape acenou discretamente — o caldeirão adquiriu o brilho prateado perfeito!",
+    "tags": ["pocoes", "fracoes", "medidas"]
+  },
+  {
+    "id": "poc-q2",
+    "subject": "Matemática",
+    "category": "Frações",
+    "subcategory": "Soma de frações",
+    "difficulty": "medio",
+    "missionIds": ["m_pocoes"],
+    "templateId": "manual_frac_soma_1",
+    "source": "manual",
+    "type": "choice",
+    "title": "Mistura da Poção Polissuco",
+    "skillTag": "Soma de frações",
+    "narrative": "Hermione despeja 1/3 de um caldeirão com hemeróbios cozidos e depois acrescenta mais 1/4 do caldeirão com sanguessugas.",
+    "question": "Que fração do caldeirão ficou preenchida após somar esses dois ingredientes?",
+    "options": [
+      { "id": "a", "label": "2/7 do caldeirão" },
+      { "id": "b", "label": "7/12 do caldeirão" },
+      { "id": "c", "label": "5/12 do caldeirão" },
+      { "id": "d", "label": "3/4 do caldeirão" }
+    ],
+    "correctAnswer": "b",
+    "displayAnswer": "7/12 do caldeirão",
+    "hints": [
+      "Jamais some denominadores diretamente! Para somar 1/3 + 1/4, precisamos de um denominador comum.",
+      "O mínimo múltiplo comum entre 3 e 4 é 12. Converta: 1/3 = 4/12 e 1/4 = 3/12.",
+      "Agora some os numeradores mantendo o denominador 12: 4/12 + 3/12."
+    ],
+    "wrongFeedback": "Lembre-se: somar 1/3 + 1/4 NÃO dá 2/7! Iguale os denominadores usando MMC(3, 4) = 12.",
+    "resolution": [
+      "MMC(3, 4) = 12.",
+      "Frações equivalentes: 1/3 = 4/12 e 1/4 = 3/12.",
+      "Soma: 4/12 + 3/12 = 7/12 do caldeirão."
+    ],
+    "explanation": "Só podemos somar partes de mesmo tamanho: transformar em doze-avos deixa as medidas compatíveis!",
+    "clueUnlocked": "Nota de Poções: Ainda restam 5/12 de espaço livre no caldeirão para a crisopérla.",
+    "tags": ["pocoes", "fracoes", "mmc"]
+  },
+  {
+    "id": "poc-q3",
+    "subject": "Matemática",
+    "category": "Porcentagem",
+    "subcategory": "Concentração percentual",
+    "difficulty": "facil",
+    "missionIds": ["m_pocoes"],
+    "templateId": "manual_pct_pocao_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Pureza da Felix Felicis",
+    "skillTag": "Cálculo de porcentagem",
+    "narrative": "O Professor Slughorn prepara 300 ml da raríssima poção Felix Felicis, na qual 15% do volume total correspondem a gotas puras de orvalho lunar.",
+    "question": "Quantos mililitros (ml) de orvalho lunar há nessa receita?",
+    "correctAnswer": 45,
+    "displayAnswer": "45 ml",
+    "unit": "ml",
+    "placeholder": "Digite o valor em ml",
+    "hints": [
+      "15% significa 15 partes a cada 100 (15/100).",
+      "Em 100 ml haveria 15 ml. Como temos 300 ml (3 vezes 100 ml), basta triplicar!",
+      "Calcule 15 × 3 = 45 ml."
+    ],
+    "wrongFeedback": "Para achar 15% de 300, multiplique 300 por 15 e divida por 100.",
+    "resolution": [
+      "15% de 300 = (15 / 100) × 300",
+      "Simplificando por 100: 15 × 3 = 45 ml."
+    ],
+    "explanation": "Dica rápida: achar 10% de 300 (30) + 5% de 300 (15) entrega 45 ml mentalmente!",
+    "clueUnlocked": "Nota de Poções: Slughorn aplaudiu seu cálculo digno do Clube do Slugue!",
+    "tags": ["pocoes", "porcentagem"]
+  },
+  {
+    "id": "poc-q4",
+    "subject": "Matemática",
+    "category": "Porcentagem",
+    "subcategory": "Desconto percentual",
+    "difficulty": "dificil",
+    "missionIds": ["m_pocoes"],
+    "templateId": "manual_pct_desconto_1",
+    "source": "manual",
+    "type": "choice",
+    "title": "Suprimentos no Beco Diagonal",
+    "skillTag": "Desconto sucessivo",
+    "narrative": "Na Botica do Beco Diagonal, um kit de balanças de latão custava 200 Galeões. Ele recebeu 20% de desconto na liquidação de volta às aulas e mais 10% de desconto extra sobre o novo valor para monitores.",
+    "question": "Qual foi o preço final pago pelo kit após os dois descontos?",
+    "options": [
+      { "id": "a", "label": "140 Galeões" },
+      { "id": "b", "label": "144 Galeões" },
+      { "id": "c", "label": "150 Galeões" },
+      { "id": "d", "label": "160 Galeões" }
+    ],
+    "correctAnswer": "b",
+    "displayAnswer": "144 Galeões",
+    "hints": [
+      "Atenção: dois descontos seguidos de 20% e 10% NÃO equivalem a 30% direto, pois o segundo incide sobre o valor já reduzido!",
+      "1º desconto (20% de 200): 200 − 40 = 160 Galeões.",
+      "2º desconto (10% sobre 160): 160 − 16 = 144 Galeões."
+    ],
+    "wrongFeedback": "Cuidado com a armadilha clássica de somar porcentagens! Aplique primeiro 20% sobre 200 (= 160) e depois 10% sobre 160.",
+    "resolution": [
+      "Valor inicial: 200 Galeões.",
+      "Após 20% de desconto: 200 × 0,80 = 160 Galeões.",
+      "Após 10% extra sobre 160: 160 × 0,90 = 144 Galeões."
+    ],
+    "explanation": "Multiplicar pelos fatores 0,8 × 0,9 = 0,72 mostra que o desconto real acumulado foi de 28% (e não 30%).",
+    "clueUnlocked": "Nota de Poções: Você economizou Galeões preciosos para ingredientes raros!",
+    "tags": ["pocoes", "porcentagem", "desconto-sucessivo"]
+  },
+  {
+    "id": "dcat-q1",
+    "subject": "Matemática",
+    "category": "Equações de 1º Grau",
+    "subcategory": "Equação ax + b = c",
+    "difficulty": "facil",
+    "missionIds": ["m_dcat", "ch3"],
+    "templateId": "manual_eq_simples_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Calibragem do Feitiço Riddikulus",
+    "spellName": "Riddikulus!",
+    "damage": 200,
+    "skillTag": "Equação de 1º grau",
+    "narrative": "Na aula de Defesa Contra as Artes das Trevas, o armário do Bicho-Papão exige resolver a frequência arcana x na equação 3x + 9 = 30 para destravar a porta com segurança.",
+    "question": "Qual é o valor de x na equação 3x + 9 = 30?",
+    "correctAnswer": 7,
+    "displayAnswer": "7",
+    "unit": "",
+    "placeholder": "Digite o valor de x",
+    "hints": [
+      "Para isolar o termo 3x, subtraia 9 dos dois lados da equação.",
+      "3x = 30 − 9 ⇒ 3x = 21.",
+      "Agora divida 21 por 3 para encontrar x."
+    ],
+    "wrongFeedback": "Lembre-se de inverter a operação ao isolar x: passe o +9 subtraindo (30 − 9 = 21) e divida por 3.",
+    "resolution": [
+      "3x + 9 = 30",
+      "3x = 30 − 9 = 21",
+      "x = 21 ÷ 3 = 7."
+    ],
+    "explanation": "Substituindo x = 7 de volta: 3(7) + 9 = 21 + 9 = 30 — o Bicho-Papão virou uma aranha de patins!",
+    "clueUnlocked": "Registro DCAT: Equações de 1º grau equilibram a energia entre varinha e escudo.",
+    "tags": ["dcat", "equacoes", "primeiro-grau"]
+  },
+  {
+    "id": "dcat-q2",
+    "subject": "Matemática",
+    "category": "Equações de 1º Grau",
+    "subcategory": "Incógnita nos dois lados",
+    "difficulty": "medio",
+    "missionIds": ["m_dcat", "ch3"],
+    "templateId": "manual_eq_ambos_lados_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Duelo de Varinhas Gêmeas",
+    "spellName": "Protego Horribilis!",
+    "damage": 200,
+    "skillTag": "Equação com x nos dois membros",
+    "narrative": "Durante o treino da Armada de Dumbledore, dois feitiços entram em equilíbrio perfeito quando 5x − 8 = 2x + 19.",
+    "question": "Qual valor de x torna os dois feitiços exatamente iguais?",
+    "correctAnswer": 9,
+    "displayAnswer": "9",
+    "unit": "",
+    "placeholder": "Digite o valor de x",
+    "hints": [
+      "Reúna os termos com x no lado esquerdo e os números puros no lado direito.",
+      "Subtraia 2x dos dois lados: 5x − 2x − 8 = 19 ⇒ 3x − 8 = 19.",
+      "Some 8 nos dois lados: 3x = 27, e divida por 3!"
+    ],
+    "wrongFeedback": "Atenção aos sinais! Ao mover 2x para a esquerda ele fica −2x, e ao mover −8 para a direita ele fica +8.",
+    "resolution": [
+      "5x − 8 = 2x + 19",
+      "5x − 2x = 19 + 8",
+      "3x = 27 ⇒ x = 9."
+    ],
+    "explanation": "Conferindo: 5(9) − 8 = 37 e 2(9) + 19 = 37. Equilíbrio mágico confirmado!",
+    "clueUnlocked": "Registro DCAT: Sempre que achar x, substitua na equação original para ter 100% de certeza!",
+    "tags": ["dcat", "equacoes", "duelo"]
+  },
+  {
+    "id": "dcat-q3",
+    "subject": "Matemática",
+    "category": "Expressões Numéricas",
+    "subcategory": "Prioridade de operações",
+    "difficulty": "facil",
+    "missionIds": ["m_dcat"],
+    "templateId": "manual_expr_1",
+    "source": "manual",
+    "type": "choice",
+    "title": "Runas de Proteção do Salão",
+    "skillTag": "Ordem das operações",
+    "narrative": "Uma runa antiga na porta da sala de Defesa exige calcular corretamente a expressão: 18 + 4 × (15 − 9) ÷ 3.",
+    "question": "Respeitando a ordem matemática das operações, qual é o resultado dessa runa?",
+    "options": [
+      { "id": "a", "label": "26" },
+      { "id": "b", "label": "44" },
+      { "id": "c", "label": "22" },
+      { "id": "d", "label": "30" }
+    ],
+    "correctAnswer": "a",
+    "displayAnswer": "26",
+    "hints": [
+      "Respeite a hierarquia: 1º parênteses, 2º multiplicação e divisão (da esquerda para a direita), 3º adição e subtração.",
+      "Dentro dos parênteses: (15 − 9) = 6. A expressão vira 18 + 4 × 6 ÷ 3.",
+      "Agora faça 4 × 6 = 24, depois 24 ÷ 3 = 8, e por fim some 18 + 8."
+    ],
+    "wrongFeedback": "Jamais some 18 + 4 antes da multiplicação! Resolva os parênteses primeiro e depois a multiplicação/divisão.",
+    "resolution": [
+      "Expressão: 18 + 4 × (15 − 9) ÷ 3",
+      "Parênteses: 18 + 4 × 6 ÷ 3",
+      "Multiplicação e divisão: 18 + 24 ÷ 3 = 18 + 8 = 26."
+    ],
+    "explanation": "Seguir a prioridade das operações evita que o feitiço saia pela culatra!",
+    "clueUnlocked": "Registro DCAT: Parênteses sempre comandam o primeiro movimento de varinha.",
+    "tags": ["dcat", "expressoes-numericas", "prioridade"]
+  },
+  {
+    "id": "dcat-q4",
+    "subject": "Matemática",
+    "category": "Equações de 1º Grau",
+    "subcategory": "Problema com equação",
+    "difficulty": "dificil",
+    "missionIds": ["m_dcat"],
+    "templateId": "manual_eq_problema_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Os Baús da Armada",
+    "skillTag": "Modelagem algébrica",
+    "narrative": "Na Sala Precisa, três baús encantados guardam juntos 76 pergaminhos de defesa. O segundo baú tem o dobro do primeiro, e o terceiro tem 6 pergaminhos a mais que o segundo.",
+    "question": "Quantos pergaminhos há no PRIMEIRO baú?",
+    "correctAnswer": 14,
+    "displayAnswer": "14 pergaminhos",
+    "unit": "pergaminhos",
+    "placeholder": "Digite a quantidade",
+    "hints": [
+      "Represente a quantidade do 1º baú por x. Então o 2º baú tem 2x e o 3º baú tem (2x + 6).",
+      "Somando os três baús: x + 2x + (2x + 6) = 76, ou seja, 5x + 6 = 76.",
+      "Subtraia 6 dos dois lados (5x = 70) e divida 70 por 5."
+    ],
+    "wrongFeedback": "Traduza o texto para uma equação: x + 2x + (2x + 6) = 76 ⇒ 5x + 6 = 76.",
+    "resolution": [
+      "1º baú: x  |  2º baú: 2x  |  3º baú: 2x + 6",
+      "x + 2x + 2x + 6 = 76 ⇒ 5x = 70 ⇒ x = 14 pergaminhos.",
+      "Conferência: 14 + 28 + 34 = 76 pergaminhos!"
+    ],
+    "explanation": "Transformar frases em expressões algébricas (x, 2x, 2x + 6) desvenda qualquer enigma da Sala Precisa!",
+    "clueUnlocked": "Registro DCAT: A Sala Precisa revelou seus três baús intactos!",
+    "tags": ["dcat", "equacoes", "problemas"]
+  },
+  {
+    "id": "cam-q1",
+    "subject": "Matemática",
+    "category": "Operações Fundamentais",
+    "subcategory": "Multiplicação e divisão",
+    "difficulty": "facil",
+    "missionIds": ["m_camara"],
+    "templateId": "manual_op_gringotes_1",
+    "source": "manual",
+    "type": "number",
+    "title": "O Cofre dos Sicles",
+    "skillTag": "Multiplicação e divisão",
+    "narrative": "Na entrada da Floresta Proibida, Hagrid repartiu igualmente 8 caixas contendo 24 biscoitos caninos cada entre 6 cestos de suprimentos para os alunos.",
+    "question": "Quantos biscoitos ficaram em cada cesto?",
+    "correctAnswer": 32,
+    "displayAnswer": "32 biscoitos",
+    "unit": "biscoitos",
+    "placeholder": "Digite a quantidade por cesto",
+    "hints": [
+      "Primeiro descubra o total de biscoitos multiplicando 8 × 24.",
+      "8 × 24 = 192 biscoitos ao todo.",
+      "Agora divida 192 igualmente entre os 6 cestos: 192 ÷ 6."
+    ],
+    "wrongFeedback": "Multiplique primeiro 8 caixas por 24 (= 192) e depois divida o total por 6 cestos.",
+    "resolution": [
+      "Total de biscoitos: 8 × 24 = 192.",
+      "Divisão em 6 cestos: 192 ÷ 6 = 32 biscoitos por cesto."
+    ],
+    "explanation": "Você também pode simplificar antes de multiplicar: (24 ÷ 6) × 8 = 4 × 8 = 32!",
+    "clueUnlocked": "Trilha da Floresta: Canino farejou pegadas prateadas rumo à clareira!",
+    "tags": ["operacoes", "multiplicacao", "divisao", "floresta"]
+  },
+  {
+    "id": "cam-q2",
+    "subject": "Matemática",
+    "category": "Potenciação e Radiciação",
+    "subcategory": "Raiz quadrada e potência",
+    "difficulty": "facil",
+    "missionIds": ["m_camara", "ch2"],
+    "templateId": "manual_pot_raiz_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Os Ladrilhos da Câmara Secreta",
+    "skillTag": "Raiz quadrada exata",
+    "narrative": "O piso cerimonial diante da estátua na Câmara Secreta tem formato perfeitamente quadrado e é composto por 196 ladrilhos de pedra verde.",
+    "question": "Quantos ladrilhos existem em cada lado desse piso quadrado (ou seja, quanto vale √196)?",
+    "correctAnswer": 14,
+    "displayAnswer": "14 ladrilhos",
+    "unit": "ladrilhos",
+    "placeholder": "Digite o valor de √196",
+    "hints": [
+      "A área de um quadrado de lado L é L² = 196, logo L = √196.",
+      "Sabemos que 10² = 100 e 15² = 225, então o número está entre 10 e 15.",
+      "Como 196 termina em 6, teste 14 × 14!"
+    ],
+    "wrongFeedback": "Procure o número inteiro positivo que, multiplicado por ele mesmo, resulta em 196.",
+    "resolution": [
+      "L² = 196 ⇒ L = √196.",
+      "Testando: 14 × 14 = 196.",
+      "Portanto, cada lado tem 14 ladrilhos."
+    ],
+    "explanation": "A radiciação é a operação inversa da potenciação: √196 = 14 porque 14² = 196.",
+    "clueUnlocked": "Selo da Câmara: Os 14 pilares laterais se iluminaram em sequência!",
+    "tags": ["radiciacao", "raiz-quadrada", "camara-secreta"]
+  },
+  {
+    "id": "cam-q3",
+    "subject": "Matemática",
+    "category": "Potenciação e Radiciação",
+    "subcategory": "Propriedades de potências",
+    "difficulty": "medio",
+    "missionIds": ["m_camara", "ch2"],
+    "templateId": "manual_pot_prop_1",
+    "source": "manual",
+    "type": "choice",
+    "title": "Amplificador de Feitiços Arcanos",
+    "skillTag": "Propriedades de potência",
+    "narrative": "Na Câmara Secreta, duas esferas de mesma base mágica combinam sua energia segundo a expressão (2³ · 2⁴) ÷ 2².",
+    "question": "Simplificando e calculando essa expressão, qual é o valor numérico obtido?",
+    "options": [
+      { "id": "a", "label": "16" },
+      { "id": "b", "label": "32" },
+      { "id": "c", "label": "64" },
+      { "id": "d", "label": "128" }
+    ],
+    "correctAnswer": "b",
+    "displayAnswer": "32",
+    "hints": [
+      "Use as propriedades de potências de mesma base: na multiplicação somamos os expoentes, e na divisão subtraímos!",
+      "No numerador: 2³ · 2⁴ = 2^(3+4) = 2⁷.",
+      "Agora divida por 2²: 2⁷ ÷ 2² = 2^(7−2) = 2⁵ = 32."
+    ],
+    "wrongFeedback": "Não multiplique os expoentes em 2³ · 2⁴! Mantenha a base 2, some 3 + 4 = 7 e subtraia 2.",
+    "resolution": [
+      "Multiplicação de mesma base: 2³ · 2⁴ = 2^(3+4) = 2⁷.",
+      "Divisão de mesma base: 2⁷ ÷ 2² = 2^(7−2) = 2⁵.",
+      "Calculando a potência: 2⁵ = 32."
+    ],
+    "explanation": "Dominar propriedades de potências torna cálculos de funções exponenciais e PG muito mais rápidos!",
+    "clueUnlocked": "Selo da Câmara: A energia estabilizou em 32 unidades arcanas!",
+    "tags": ["potenciacao", "propriedades", "camara-secreta"]
+  },
+  {
+    "id": "cam-q4",
+    "subject": "Matemática",
+    "category": "Problemas Contextualizados",
+    "subcategory": "Raciocínio em múltiplas etapas",
+    "difficulty": "dificil",
+    "missionIds": ["m_camara", "m_dcat"],
+    "templateId": "manual_prob_quadribol_1",
+    "source": "manual",
+    "type": "number",
+    "title": "Placar da Taça de Quadribol",
+    "skillTag": "Problema contextualizado",
+    "narrative": "Na final da Taça de Quadribol de Hogwarts, cada gol da Goles vale 10 pontos e capturar o Pomo de Ouro vale 150 pontos. A equipe vencedora marcou 9 gols e também capturou o Pomo de Ouro, terminando com 60 pontos de vantagem sobre o adversário.",
+    "question": "Quantos pontos a equipe ADVERSÁRIA marcou nessa partida?",
+    "correctAnswer": 180,
+    "displayAnswer": "180 pontos",
+    "unit": "pontos",
+    "placeholder": "Digite a pontuação adversária",
+    "hints": [
+      "Primeiro calcule a pontuação total da equipe vencedora: 9 gols de 10 pontos + 150 pontos do Pomo.",
+      "Pontuação vencedora: (9 × 10) + 150 = 90 + 150 = 240 pontos.",
+      "Como o vencedor teve 60 pontos a mais que o adversário, faça 240 − 60."
+    ],
+    "wrongFeedback": "Some os pontos dos 9 gols (90) com o Pomo de Ouro (150) para obter 240, e depois subtraia a vantagem de 60 pontos!",
+    "resolution": [
+      "Pontos de gols do vencedor: 9 × 10 = 90 pontos.",
+      "Total com o Pomo de Ouro: 90 + 150 = 240 pontos.",
+      "Pontuação do adversário: 240 − 60 = 180 pontos."
+    ],
+    "explanation": "Dividir um problema longo em pequenas etapas claras transforma qualquer desafio complexo em passos simples!",
+    "clueUnlocked": "Crônica de Hogwarts: 240 a 180 — uma partida histórica no estádio!",
+    "tags": ["problemas", "quadribol", "raciocinio"]
+  },
+  {
+    "id": "cam-q5",
+    "subject": "Matemática",
+    "category": "Expressões Numéricas",
+    "subcategory": "Potências e raízes em expressões",
+    "difficulty": "dificil",
+    "missionIds": ["m_camara", "m_dcat"],
+    "templateId": "manual_expr_pot_raiz_1",
+    "source": "manual",
+    "type": "number",
+    "title": "O Cadeado Rúnico da Floresta",
+    "skillTag": "Expressão com potência e raiz",
+    "narrative": "Um baú deixado pelos centauros na Floresta Proibida abre apenas ao inserir o resultado exato da expressão: 4² + √81 × 3 − 10.",
+    "question": "Qual é o valor numérico de 4² + √81 × 3 − 10?",
+    "correctAnswer": 33,
+    "displayAnswer": "33",
+    "unit": "",
+    "placeholder": "Digite o resultado",
+    "hints": [
+      "Comece resolvendo potências e raízes: 4² = 16 e √81 = 9.",
+      "Substituindo na expressão, temos: 16 + 9 × 3 − 10.",
+      "Faça a multiplicação antes da soma/subtração: 9 × 3 = 27, depois 16 + 27 − 10."
+    ],
+    "wrongFeedback": "Resolva 4² (= 16) e √81 (= 9), multiplique 9 × 3 (= 27) antes de somar 16 e subtrair 10!",
+    "resolution": [
+      "Potência e raiz: 4² = 16 e √81 = 9.",
+      "Multiplicação: 16 + (9 × 3) − 10 = 16 + 27 − 10.",
+      "Soma e subtração: 43 − 10 = 33."
+    ],
+    "explanation": "Ordem universal das expressões: 1º parênteses, 2º potências/raízes, 3º multiplicações/divisões, 4º adições/subtrações.",
+    "clueUnlocked": "Trilha da Floresta: O baú dos centauros revelou um mapa estelar!",
+    "tags": ["expressoes-numericas", "potenciacao", "radiciacao"]
+  },
+  {
+    "id": "ch3-q7",
+    "subject": "Matemática",
+    "category": "Logaritmos",
+    "subcategory": "Tempo crítico logarítmico",
+    "difficulty": "medio",
+    "missionIds": ["ch3", "ch2"],
+    "templateId": "manual_log_2",
+    "source": "manual",
+    "type": "choice",
+    "title": "O Relógio Arcano de Base 3",
+    "spellName": "Arresto Momentum!",
+    "isBonus": true,
+    "damage": 0,
+    "bonusPoints": 150,
+    "skillTag": "Bônus: Logaritmos",
+    "narrative": "Uma fenda temporal pulsa segundo E(t) = 2 · 3^t (com t em minutos). Precisamos travá-la exatamente no instante em que E(t) alcança 162 unidades.",
+    "question": "Usando a relação 3^t = 81 ⇔ t = log₃(81), em quantos minutos t isso acontece?",
+    "options": [
+      { "id": "a", "label": "3 minutos" },
+      { "id": "b", "label": "4 minutos" },
+      { "id": "c", "label": "5 minutos" },
+      { "id": "d", "label": "9 minutos" }
+    ],
+    "correctAnswer": "b",
+    "displayAnswer": "4 minutos",
+    "hints": [
+      "Iguale a função a 162: 2 · 3^t = 162 e divida os dois lados por 2.",
+      "Obtemos 3^t = 81, ou seja, t = log₃(81).",
+      "Calcule as potências de 3: 3¹ = 3, 3² = 9, 3³ = 27, 3⁴ = 81!"
+    ],
+    "wrongFeedback": "Divida 162 por 2 (= 81) e descubra quantas vezes o 3 multiplicado por si mesmo dá 81.",
+    "resolution": [
+      "2 · 3^t = 162 ⇒ 3^t = 162 ÷ 2 = 81.",
+      "t = log₃(81).",
+      "Como 3⁴ = 81, temos t = 4 minutos."
+    ],
+    "explanation": "Saber calcular logaritmos de bases 2, 3 e 10 permite prever o tempo exato de qualquer fenômeno exponencial!",
+    "tags": ["logaritmos", "batalha", "tempo"]
+  }
+]
+
